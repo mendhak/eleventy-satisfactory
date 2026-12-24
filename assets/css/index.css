@@ -273,3 +273,8 @@ pre code {
 .lightbox-image {
   cursor: pointer;
 }
+
+figure > .lightbox-image {
+  display: block;
+  text-align: center;
+}
